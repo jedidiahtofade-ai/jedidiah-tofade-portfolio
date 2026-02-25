@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jedidiah Tofade | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #0f172a;
+            padding: 20px 10%;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 100px 10%;
+            min-height: 100vh;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to right, #0f172a, #1e293b);
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: #38bdf8;
+            border: none;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            text-decoration: none;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        .about, .contact {
+            background: #1e293b;
+        }
+
+        h3 {
+            margin-bottom: 20px;
+            color: #38bdf8;
+            font-size: 28px;
+        }
+
+        .skills-container, .projects-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            background: #334155;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0f172a;
+        }
+
+        @media(max-width: 768px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Jedidiah Tofade</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Hi, I'm Jedidiah 👋</h2>
+        <p>Student | Tech Enthusiast | Problem Solver</p>
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h3>About Me</h3>
+    <p>
+        I am a passionate student interested in mathematics, programming,
+        and creative technology. I enjoy solving logical problems,
+        building applications, and learning new concepts daily.
+    </p>
+</section>
+
+<section id="skills">
+    <h3>My Skills</h3>
+    <div class="skills-container">
+        <div class="card">Python Programming</div>
+        <div class="card">HTML & CSS</div>
+        <div class="card">Problem Solving</div>
+        <div class="card">Logical Reasoning</div>
+        <div class="card">App Development</div>
+        <div class="card">Mathematics</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h3>Projects</h3>
+    <div class="projects-container">
+        <div class="card">
+            <h4>Network Device Locator</h4>
+            <p>A web app that detects and monitors devices connected to a network.</p>
+        </div>
+
+        <div class="card">
+            <h4>Logic Solver Tool</h4>
+            <p>An application that simplifies propositional logic statements.</p>
+        </div>
+
+        <div class="card">
+            <h4>Portfolio Website</h4>
+            <p>A personal website showcasing my skills and projects.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h3>Contact Me</h3>
+    <p>Email: yourname@email.com</p>
+    <p>LinkedIn: linkedin.com/in/yourname</p>
+    <p>GitHub: github.com/yourname</p>
+</section>
+
+<footer>
+    <p>© 2026 Jedidiah Tofade | Built with passion 💙</p>
+</footer>
+
+</body>
+</html>
